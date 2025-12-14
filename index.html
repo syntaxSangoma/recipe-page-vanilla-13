@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Nkosinathi Dhanda">
+    <meta name="description" content="A clean, responsive recipe page built using vanilla HTML and CSS.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Page</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./images/Syntax-Sangoma-Favicon.png" type="image/x-icon">
+</head>
+
+<body>
+    <main class="recipe-card">
+        <figure class="recipe-card__hero-image">
+            <img src="./images/image-omelette.jpeg" alt="omelette" width="1312" height="600">
+            <figcaption class="offscreen">image-omelette</figcaption>
+        </figure>
+
+        <section class="recipe-card__content">
+            <section class="recipe-card__intro">
+                <h1 class="recipe-card__title">Simple Omelette Recipe</h1>
+                <p class="recipe-card__intro-description">
+                    An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs cooked to
+                    perfection, optionally filled with your choice of cheese, vegetables, or meats.
+                </p>
+            </section>
+
+            <section class="recipe-card__prep-time">
+                <h3 class="recipe-card__subheading">Preparation time</h3>
+
+                <ul class="recipe-card__time-segments">
+                    <li>
+                        <div class="recipe-card__time-segment">
+                            <span>Total:</span> Approximately 10 minutes
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__time-segment">
+                            <span>Preparation:</span> 5 minutes
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__time-segment">
+                            <span>Cooking:</span> 5 minutes
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="recipe-card__ingredients">
+                <h2 class="recipe-card__heading">Ingredients</h2>
+
+                <ul class="recipe-card__ingredients-list">
+                    <li>
+                        <div class="recipe-card__ingredient">
+                            2-3 large eggs
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__ingredient">
+                            Salt, to taste
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__ingredient">
+                            Pepper, to taste
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__ingredient">
+                            1 tablespoon of butter or oil
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__ingredient">
+                            Optional fillings: cheese, diced vegetables, cooked meats, herbs
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <div class="recipe-page__line"></div>
+
+            <section class="recipe-card__instructions">
+                <h2 class="recipe-card__heading">Instructions</h2>
+
+                <ol class="recipe-card__instructions-list">
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Beat the eggs:</span> In a bowl, beat the eggs with a pinch of salt and pepper until
+                            they
+                            are
+                            well mixed.
+                            You can add a tablespoon of water or milk for a fluffier texture.
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Heat the pan:</span> Place a non-stick frying pan over medium heat and add butter or
+                            oil.
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Cook the omelette:</span> Once the butter is melted and bubbling, pour in the eggs.
+                            Tilt
+                            the
+                            pan to ensure
+                            the eggs evenly coat the surface.
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Add fillings (optional):</span> When the eggs begin to set at the edges but are still
+                            slightly
+                            runny in the
+                            middle, sprinkle your chosen fillings over one half of the omelette.
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Fold and serve:</span> As the omelette continues to cook, carefully lift one edge and
+                            fold
+                            it
+                            over the
+                            fillings. Let it cook for another minute, then slide it onto a plate.
+                        </div>
+                    </li>
+
+                    <li>
+                        <div class="recipe-card__instruction">
+                            <span>Enjoy:</span> Serve hot, with additional salt and pepper if needed.
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <div class="recipe-page__line"></div>
+
+            <section class="recipe-card__nutrition">
+                <h2 class="recipe-card__heading">Nutrition</h2>
+
+                <p class="recipe-card__nutrition-description">
+                    The table below shows nutritional values per serving without the additional fillings.
+                </p>
+
+                <table>
+                    <tr>
+                        <td class="recipe-card__nutrient">Calories</td>
+                        <td class="recipe-card__nutrient-value">277kcal</td>
+                    </tr>
+
+                    <tr>
+                        <td class="recipe-card__nutrient">Carbs</td>
+                        <td class="recipe-card__nutrient-value">0g</td>
+                    </tr>
+
+                    <tr>
+                        <td class="recipe-card__nutrient">Protein</td>
+                        <td class="recipe-card__nutrient-value">20g</td>
+                    </tr>
+
+                    <tr>
+                        <td class="recipe-card__nutrient">Fat</td>
+                        <td class="recipe-card__nutrient-value">22g</td>
+                    </tr>
+                </table>
+            </section>
+        </section>
+    </main>
+</body>
+
+</html>
